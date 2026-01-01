@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Explorer & Recommender</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="title">🎬 Movie Explorer & Recommender</h1>
+    <p class="subtitle">Search • Discover • Sort Movies Instantly</p>
+
+    <div class="search-box">
+        <input type="text" id="movieInput" placeholder="Search movies like Inception, Avatar...">
+        <button onclick="searchMovie()">Search</button>
+
+        <select id="sortOption" onchange="sortMovies()">
+            <option value="">Sort By</option>
+            <option value="year">Release Year</option>
+            <option value="rating">IMDb Rating</option>
+        </select>
+    </div>
+
+    <div id="movieContainer" class="movie-container"></div>
+<h2 class="rec-title">🎯 Recommended Movies</h2>
+<div id="recommendContainer" class="movie-container"></div>
+    <script src="script.js"></script>
+    <footer class="footer">
+    <p>
+        Developed by <b>Dushyant Sahu</b> | 
+        B.Tech CSE (Data Science) | 
+        RCET
+    </p>
+</footer>
+</body>
+</html>
